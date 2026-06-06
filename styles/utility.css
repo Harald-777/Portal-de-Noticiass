@@ -1,0 +1,7 @@
+.ativar-grid{
+  display: grid;
+}
+
+.grid-auto-flow{
+  grid-auto-flow: column;
+}
