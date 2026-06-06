@@ -1,0 +1,87 @@
+main{
+  display: grid;
+  margin-block: 40px;
+  row-gap: 80px;
+  #Destaques{
+    .card{
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      &::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
+      }
+
+      figcaption{
+        position: absolute;
+        bottom: 0;
+
+        padding: 24px;
+
+        &:has(.h3)
+        {
+          padding: 12px;
+        }
+        
+        p{
+          margin-top: 8px;
+        }
+      }
+    }
+    
+    img{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+  }
+
+  section header{
+    border-top: 1px solid var(--stroke-color);
+    padding-block: 12px 24px;
+    font: var(--text-span);
+    color: var(--text-color-secondary);
+
+    a{
+      justify-self: end;
+      align-items: center;
+
+      span{
+        background-image: url(../assets/icones/ngcbranco.svg);
+        width: 16px;
+        height: 16px;
+      }
+
+      &:hover span{
+        background-image: url(../assets/icones/ArrowRight.svg);
+      }
+    }
+  }
+
+  #MaisLidas{
+    &>div{
+      font: var(--h2-1);
+      grid-template-columns: repeat(4, 1fr);
+      img{
+        height: 160px;
+      }
+
+      figure{
+        position: relative;
+
+        .tag{
+          position: absolute;
+          top: 8px;
+          left: 8px;
+        }
+
+        p{
+          margin-top: 8px;
+        }
+      }
+    }
+  }
+}
