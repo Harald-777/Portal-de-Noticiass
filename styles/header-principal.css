@@ -11,7 +11,9 @@
 }
 
 #SegundaParte{
-  
+  border: solid var(--stroke-color) 1px;
+  border-inline: none;
+  padding-block: 14px;
   ul{
     list-style: none;
     justify-content: space-between;
