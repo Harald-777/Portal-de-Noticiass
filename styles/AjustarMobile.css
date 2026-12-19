@@ -1,0 +1,72 @@
+.mobile-hide{
+    display: none;
+}
+
+/* tela pc */
+@media (width >= 80em) {
+    .mobile-hide{
+        display: initial;
+    } 
+}
+
+/* tela mobile */
+@media (width <= 70em){
+    #SegundaParte ul{
+        gap: 2rem;
+        white-space: nowrap;
+    }
+
+    .even-columns{
+        grid-template-columns: 1fr !important;
+        
+    }
+
+    #Destaques{
+        grid-area: Destaques;
+        grid-auto-flow: row;
+
+        & > figure{
+            
+
+            p{
+                font-size: 0.9rem;
+            }
+        }
+    }
+
+    #IA{
+        grid-area: IA;
+        grid-auto-flow: row;
+    }
+
+    #MaisLidas{
+        grid-area: MaisLidas;
+    }
+
+    #IA{
+        grid-area: IA;
+    }
+
+    aside{
+        grid-area: aside;
+    }
+
+    img{
+        max-width: 100%;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+
+        grid-template-areas: 
+        "Destaques"
+        "MaisLidas"
+        "IA"
+        "aside";
+    }
+}
+
+.even-columns{
+    display: grid;
+    /* gap: 1rem; */
+}

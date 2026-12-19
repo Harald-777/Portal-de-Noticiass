@@ -6,7 +6,7 @@
   
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Portal de Noticias</title>
 
   <link rel="stylesheet" href="styles/index.css">
@@ -20,7 +20,7 @@
     <header>
       <section id="PrimeiraParte" class="ativar-grid grid-auto-flow">
         <div>
-          <img src="assets/icones/List.svg" alt=""> <span>Menu</span>
+          <img src="assets/icones/List.svg" alt=""> <span class="mobile-hide">Menu</span>
         </div>
 
         <div>
@@ -28,7 +28,7 @@
         </div>
 
         <div>
-          <span>Buscar</span> <img src="assets/icones/MagnifyingGlass.svg" alt="">
+          <span class="mobile-hide">Buscar</span> <img src="assets/icones/MagnifyingGlass.svg" alt="">
         </div>
       </section>
 
@@ -49,7 +49,7 @@
     </header>
 
     <main>
-      <section id="Destaques" class="ativar-grid grid-auto-flow gap-16">
+      <section id="Destaques" class="ativar-grid grid-auto-flow gap-16 ">
         <figure class="card">
           <img src="assets/imagens/Image 01.png" alt="">
 
@@ -62,7 +62,7 @@
           </figcaption>
         </figure>
 
-        <div class="ativar-grid grid-temp-colls gap-16">
+        <div class="ativar-grid grid-temp-colls gap-16 even-columns">
           <figure class="card">
             <img src="assets/imagens/Image 02.png" alt="">
 
@@ -111,6 +111,7 @@
             </figcaption>
           </figure>
         </div>
+        
       </section>
 
       <section id="MaisLidas" class="ativar-grid">
@@ -123,7 +124,7 @@
           </a>
         </header>
 
-        <div class="ativar-grid gap-16">
+        <div class="ativar-grid gap-16 even-columns">
           <figure>
             <span class="tag">Veículos</span>
             <img src="assets/imagens/Image 06.png" alt="">
@@ -222,7 +223,7 @@
       </section>
 
       <aside>
-        <div><img src="assets/imagens/Ads.png" alt=""></div>
+        <div><img src="assets/imagens/Ads.png" alt="" class="mobile-hide"></div>
         
         <section id="viuisso">
           <header class="ativar-grid grid-auto-flow">
